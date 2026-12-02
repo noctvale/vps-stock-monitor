@@ -50,5 +50,5 @@ systemctl daemon-reload && systemctl restart stock-monitor
 
 安装命令：
 ```
-wget -O sm.sh https://raw.githubusercontent.com/ypkin/vps-stock-monitor/refs/heads/main/sm.sh && chmod +x sm.sh && ./sm.sh
+wget -O sm.sh https://raw.githubusercontent.com/noctvale/vps-stock-monitor/refs/heads/main/sm.sh && chmod +x sm.sh && ./sm.sh
 ```
